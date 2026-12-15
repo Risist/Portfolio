@@ -1,9 +1,4 @@
 # Game Jam projects
-I attended over 30+ game jams.
-Usually took a leading role over the whole project.
-I was planning development, directing other developers, setting up priorities.
-
-Some of game jam projects I've made:
 
 ## Untitled Ant Game | [Link To Gameplay](https://www.youtube.com/watch?v=DBOafBNSwoo)
 
@@ -19,7 +14,7 @@ Some of game jam projects I've made:
   </tr>
 </table>
 
-## Burned by the Poi [Link To Gameplay](https://www.youtube.com/watch?v=kpJcUqiBbu4)
+## Burned by the Poi | [Link To Gameplay](https://www.youtube.com/watch?v=kpJcUqiBbu4)
 <table>
   <tr>
     <td width="50%" valign="top">
